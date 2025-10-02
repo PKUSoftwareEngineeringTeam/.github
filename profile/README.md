@@ -78,7 +78,7 @@ To create your first blog with Allay, follow these quick steps:
 
    Your blog will be available locally at `http://localhost:8000`.
 
-🔗 **Full Documentation:** [Read the full User Documentation](<LINK_TO_DOCS_OR_USER_GUIDE>)
+🔗 **Full Documentation:** [Read the full User Documentation](https://pkusoftwareengineeringteam.github.io/Axolotl-Wiki/)
 
 ---
 
@@ -87,7 +87,7 @@ To create your first blog with Allay, follow these quick steps:
 We welcome contributions from everyone! Whether you are looking to fix a bug, suggest a new feature, or improve documentation, your help is appreciated.
 
 * **Report Issues:** Found a bug or have a feature idea for the Engine, Theme, or Extension? Please open an issue on the relevant repository's **[Issue Tracker]** (e.g., [Allay Engine Issues](https://github.com/PKUSoftwareEngineeringTeam/Allay/issues)).
-* **Developers:** Start with the [Developer Documentation](<LINK_TO_DEV_GUIDE>) to understand the project structure and best practices.
+* **Developers:** Start with the [Developer Documentation](https://github.com/PKUSoftwareEngineeringTeam/Allay/blob/main/doc/dev/developer-guide.md) to understand the project structure and best practices.
 
 ---
 
